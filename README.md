@@ -18,7 +18,6 @@ Marine Debris Database[link](https://sitka-sound-science-center-marine-debris.on
 A database built for the Sitka Sound Science Center, still used by 28+ scientists there. 
 <sub>The linked demo is a public copy on a free host and can take a minute to wake up. SSSC runs its own internal deployment.</sub>
 
-### open source interests
+### open source interest(s)
 
 - llama.cpp / ggml: C/C++ LLM inference engine and the tensor library under it.
-- OpenTelemetry Python: the Python SDK and instrumentation for the OpenTelemetry observability standard.
