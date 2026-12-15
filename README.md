@@ -1,23 +1,29 @@
-
 ```
  (\_/)     Joe Patricio (he/him)
- ( •.•)    vancouver, wa
- / >[GPU]
+ ( •.•)    B.S. Computer Science, WWU · Vancouver, WA
+ / >[GPU]  LLM inference · GPU performance · C++ / CUDA
 ```
 
-BunnyTracker[link](https://bunny-tracker.app/)
-A self-hosted pet monitor that detects motion in real time and classifies rabbit behavior with ML.
 
-Legislative Tracker[link](https://www.indigenousjusttransition.org/legislative-tracker)
-Tracks legislation for Washington State's 29 tribal nations.
+### inference & systems
 
-Warren[link](https://github.com/JoeyPatricio/warren)
-Workstation remote access system and GPU job scheduler using Wake on Lan.
+**[tinyserve](https://github.com/JoeyPatricio/tinyserve)** <sub>early stages</sub>  
+An LLM inference engine I'm building from scratch to learn how serving works, one layer at a time.
 
-Marine Debris Database[link](https://sitka-sound-science-center-marine-debris.onrender.com/)
-A database built for the Sitka Sound Science Center, still used by 28+ scientists there. 
-<sub>The linked demo is a public copy on a free host and can take a minute to wake up. SSSC runs its own internal deployment.</sub>
+**[llama.cpp / ggml](https://github.com/ggml-org/llama.cpp/pulls?q=is%3Apr+author%3AJoeyPatricio)**  
+Contributor to the C/C++ inference engine and its tensor library.
 
-### open source interest(s)
+**[Bunny Tracker](https://bunny-tracker.app/)**  
+A Raspberry Pi 5 with a NoIR camera that watches my rabbits around the clock. It detects motion, saves clips, and classifies behavior with a MobileNetV4 + temporal model running on ONNX Runtime.
 
-- llama.cpp / ggml: C/C++ LLM inference engine and the tensor library under it.
+**[Warren](https://github.com/JoeyPatricio/warren)**  
+A GPU job scheduler for my home workstation. A Raspberry Pi queues jobs, wakes the workstation over Wake-on-LAN, and lets it sleep when the queue is empty. The coordinator is Hutch; the CLI is Thump.
+
+### for organizations
+
+**[Indigenous Just Transition](https://www.indigenousjusttransition.org/legislative-tracker)**  
+Software engineer, setting technical direction for the [Legislative Tracker](https://www.indigenousjusttransition.org/legislative-tracker), which follows legislation for Washington State's 29 tribal nations, and a new cumulative-impacts mapping platform.
+
+**[Marine Debris Database](https://sitka-sound-science-center-marine-debris.onrender.com/)**  
+Built for the Sitka Sound Science Center, where 28+ scientists still use it.  
+<sub>The demo is a public copy on a free host, so the first load can take a minute. SSSC runs its own deployment.</sub>
