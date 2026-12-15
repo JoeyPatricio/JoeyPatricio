@@ -13,18 +13,15 @@ A minimal from-scratch LLM inference engine.
 Contributor to the C/C++ inference engine and its tensor library.
 
 **[Bunny Tracker](https://bunny-tracker.app/)**  
-Rabbit monitoring system on a Raspberry Pi 5 with an IR camera.  
-MobileNetV4 + temporal model running on ONNX Runtime.
+Rabbit monitoring system on a Raspberry Pi 5 with an IR camera. MobileNetV4 + temporal model running on ONNX Runtime.
 
 **[Warren](https://github.com/JoeyPatricio/warren)**  
-GPU job scheduler for home workstations.  
-A Raspberry Pi queues jobs and wakes the workstation over Wake-on-LAN.
+GPU job scheduler for home workstations. A Raspberry Pi queues jobs and wakes the workstation over Wake-on-LAN.
 
 ### for organizations
 
 **[Indigenous Just Transition](https://www.indigenousjusttransition.org/legislative-tracker)**  
-Leading software development for the Legislative Tracking and  
-new cumulative-impacts mapping platform projects.
+Leading software development for the Legislative Tracking and new cumulative-impacts mapping platform projects.
 
 **[Marine Debris Database](https://sitka-sound-science-center-marine-debris.onrender.com/)**  
 Database for the Sitka Sound Science Center, used by 28+ scientists.  
