@@ -21,7 +21,7 @@ GPU job scheduler for home workstations. A Raspberry Pi queues jobs and wakes th
 ### for organizations
 
 **[Indigenous Just Transition](https://www.indigenousjusttransition.org/legislative-tracker)**  
-Leading software development for the Legislative Tracking and new cumulative-impacts mapping platform projects.
+Contract software development for the Legislative Tracking and new cumulative-impacts mapping platform projects.
 
 **[Marine Debris Database](https://sitka-sound-science-center-marine-debris.onrender.com/)**  
 Database for the Sitka Sound Science Center, used by 28+ scientists.  
